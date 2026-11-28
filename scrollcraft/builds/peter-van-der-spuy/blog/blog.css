@@ -75,7 +75,7 @@ a:focus-visible, button:focus-visible {
 .pv-mark:hover .pv-mark__word { color: var(--pv-rust-ink); }
 .pv-mark:active { opacity: 0.75; }
 .pv-nav { display: flex; gap: clamp(1rem, 2.2vw, 2rem); margin-inline: auto; }
-.pv-nav a { font-size: 1rem; font-weight: 600; color: var(--pv-rust); text-decoration: none; padding: 0.3rem 0; border-bottom: 2px solid transparent; }
+.pv-nav a { font-size: 1rem; font-weight: 600; color: var(--pv-rust); text-decoration: none; padding: 0.3rem 0; border-bottom: 2px solid transparent; white-space: nowrap; }
 .pv-nav a:hover, .pv-nav a[aria-current="page"] { color: var(--pv-rust-ink); border-color: var(--pv-rust); }
 .pv-nav a:active { color: var(--pv-rust-ink); }
 .pv-nav-cta {
@@ -87,7 +87,7 @@ a:focus-visible, button:focus-visible {
 .pv-nav-cta:active { transform: translateY(1px); }
 /* the larger nav needs room: step it down on laptop-narrow screens before hiding it */
 @media (max-width: 1180px) { .pv-mark__badge { width: 50px; height: 50px; } .pv-mark__word { font-size: 0.95rem; } .pv-nav a { font-size: 0.9rem; } .pv-nav-cta { font-size: 0.85rem; padding: 0.55rem 1rem; } }
-@media (max-width: 960px) { .pv-nav { display: none; } }
+@media (max-width: 1060px) { .pv-nav { display: none; } }
 /* with the section nav hidden, badge + wordmark + CTA outgrow a 390px
    phone; let the wordmark wrap and tighten the CTA (same as index.html) */
 @media (max-width: 480px) {

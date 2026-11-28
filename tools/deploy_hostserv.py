@@ -17,7 +17,8 @@ import ftplib, hashlib, io, json, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "scrollcraft", "builds", "peter-van-der-spuy")
 MANIFEST = os.path.join(ROOT, "tools", ".deploy_manifest.json")
-TOP = [".htaccess", "index.html", "scrollcraft.css", "scrollcraft.js", "robots.txt", "sitemap.xml"]
+TOP = [".htaccess", "index.html", "scrollcraft.css", "scrollcraft.js", "robots.txt", "sitemap.xml",
+       "juno-for-sale.html", "juno-email.html"]
 RETIRED = "_old_wordpress"
 KEEP_ON_RETIRE = {".", "..", ".well-known", "cgi-bin", ".ftpquota", RETIRED}
 DIRS = ["assets", "blog"]

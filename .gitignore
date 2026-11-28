@@ -24,3 +24,6 @@ Thumbs.db
 # secrets and deploy state
 .env
 tools/.deploy_manifest.json
+
+# social media packs (delivered via Drive, not the site)
+social/

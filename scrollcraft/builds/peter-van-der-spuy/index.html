@@ -158,7 +158,7 @@
   .pv-mark:active { opacity: 0.75; }
   .pv-nav { display: flex; gap: clamp(1rem, 2.2vw, 2rem); margin-inline: auto; }
   /* hover/active colour changes are instant: only transform and opacity animate */
-  .pv-nav a { font-size: 1rem; font-weight: 600; color: var(--pv-rust); text-decoration: none; padding: 0.3rem 0; border-bottom: 2px solid transparent; }
+  .pv-nav a { font-size: 1rem; font-weight: 600; color: var(--pv-rust); text-decoration: none; padding: 0.3rem 0; border-bottom: 2px solid transparent; white-space: nowrap; }
   .pv-nav a:hover { color: var(--pv-rust-ink); border-color: var(--pv-rust); }
   .pv-nav a:active { color: var(--pv-rust-ink); }
   .pv-nav-cta {
@@ -170,7 +170,7 @@
   .pv-nav-cta:active { transform: translateY(1px); }
   /* the larger nav needs room: step it down on laptop-narrow screens before hiding it */
 @media (max-width: 1180px) { .pv-mark__badge { width: 50px; height: 50px; } .pv-mark__word { font-size: 0.95rem; } .pv-nav a { font-size: 0.9rem; } .pv-nav-cta { font-size: 0.85rem; padding: 0.55rem 1rem; } }
-@media (max-width: 960px) { .pv-nav { display: none; } }
+@media (max-width: 1060px) { .pv-nav { display: none; } }
   /* with the section nav hidden, badge + wordmark + CTA outgrow a 390px
      phone (the CTA was clipped at the right edge, worse at 360/375). Let
      the wordmark wrap to two lines and tighten the CTA instead. */
@@ -382,6 +382,7 @@
     <a href="#safari">Safari</a>
     <a href="#podcast">Podcast</a>
     <a href="blog/">Blog</a>
+    <a href="juno-for-sale.html">For Sale</a>
   </nav>
   <a class="pv-nav-cta" href="#podcast">Follow the journey</a>
 </header>
@@ -701,6 +702,7 @@
           <div class="pv-prose">
             <p>Endurance racing is the discipline Peter is proudest of. Through the 2023 Southern African Endurance Series National Championship he shared a Cape Town-entered Dolphin Engineering car with co-drivers Byron Mitchell and Nian du Toit: a privateer Juno SS3 sports-prototype, Nissan V6-powered, running all season against factory-backed Lamborghini and Mercedes-AMG GT3 machinery.</p>
             <p>The title fight came down to the Nine-Hours of Kyalami, the series' blue-riband finale, with 44 cars on the grid and the race live on SuperSport. The Dolphin Engineering crew were named among the teams with a real shot at the championship, and they held on to finish the season third in Class A, against a grid built to beat them.</p>
+            <p class="pv-close-line"><a href="juno-for-sale.html" style="color:inherit;">The Juno SS3 from this campaign is now for sale.</a></p>
           </div>
           <div class="pv-stats" style="position:relative; z-index:1;">
             <div><div class="pv-stat__num">9</div><div class="pv-stat__label">hours, Kyalami finale</div></div>
