@@ -199,6 +199,12 @@
     .pv-menu a:last-child { border-bottom: 0; }
     .pv-menu a:hover, .pv-menu a:active { color: var(--pv-rust-ink); }
     .pv-nav-cta { margin-left: auto; }
+    .pv-menu-btn { margin-right: 0.35rem; }
+  }
+  /* phones: the top CTA goes (the follow links live in the footer); the menu button sits clear of the right edge */
+  @media (max-width: 700px) {
+    .pv-nav-cta { display: none; }
+    .pv-menu-btn { margin-left: auto; margin-right: 0.75rem; }
   }
   @media (prefers-reduced-motion: reduce) { .pv-menu, .pv-menu.is-open, .pv-menu-btn__bars i { transition: none; } }
   /* with the section nav hidden, badge + wordmark + CTA outgrow a 390px
